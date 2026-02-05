@@ -1,0 +1,36 @@
+{
+  "scenarios_tested": 4,
+  "total_iterations_baseline": 15,
+  "total_iterations_feedbackfuzz": 11,
+  "average_improvement_pct": 27.916666666666664,
+  "per_scenario_results": [
+    {
+      "name": "Syntax Error - Missing Semicolon",
+      "actual_iterations": 2,
+      "baseline_expected": 3,
+      "feedbackfuzz_expected": 2,
+      "improvement_pct": 33.33333333333333
+    },
+    {
+      "name": "Type Error - Undeclared Variable",
+      "actual_iterations": 2,
+      "baseline_expected": 3,
+      "feedbackfuzz_expected": 2,
+      "improvement_pct": 33.33333333333333
+    },
+    {
+      "name": "Semantic Error - Array Index Out of Bounds",
+      "actual_iterations": 3,
+      "baseline_expected": 4,
+      "feedbackfuzz_expected": 3,
+      "improvement_pct": 25.0
+    },
+    {
+      "name": "Complex - Multiple Error Types",
+      "actual_iterations": 4,
+      "baseline_expected": 5,
+      "feedbackfuzz_expected": 4,
+      "improvement_pct": 20.0
+    }
+  ]
+}
